@@ -1,1 +1,0 @@
-![Imagem Git](C:\Users\User\Desktop\Trabalhos IFSC\2020.2\Eletrônica I)
